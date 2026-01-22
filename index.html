@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>テニス</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1>🎾 テニストレーニング表</h1>
+
+<div class="date-box">
+  <label>📆 日付：</label>
+  <input type="date" id="training-date">
+</div>
+
+<table id="training-table">
+  <thead>
+    <tr>
+      <th>項目</th>
+      <th>内容</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>技術練習</td>
+      <td contenteditable data-key="tech">フォアハンド安定</td>
+    </tr>
+    <tr>
+      <td>フィジカル</td>
+      <td contenteditable data-key="physical">ランニング20分</td>
+    </tr>
+    <tr>
+      <td>戦術・メンタル</td>
+      <td contenteditable data-key="mental">ラリー継続</td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="hint">※ 日付ごとに自動保存されます</p>
+<h1>🎾 テニストレーニング表</h1>
+
+<div class="date-box">
+  <label>📆 日付：</label>
+  <input type="date" id="training-date">
+</div>
+
+<table id="training-table">
+  <tbody>
+    <tr>
+      <th>技術練習</th>
+      <td>
+        <textarea data-key="tech" placeholder="例：フォアハンド安定"></textarea>
+      </td>
+    </tr>
+    <tr>
+      <th>フィジカル</th>
+      <td>
+        <textarea data-key="physical" placeholder="例：ランニング20分"></textarea>
+      </td>
+    </tr>
+    <tr>
+      <th>戦術・メンタル</th>
+      <td>
+        <textarea data-key="mental" placeholder="例：ラリー継続"></textarea>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="hint">※ 日付ごとに自動保存されます</p>
+<h2>🎾 テニストレーニング記録</h2>
+
+<div class="date-box">
+  📆 <input type="date" id="date">
+</div>
+
+<table>
+  <tr>
+    <th>技術</th>
+    <td><textarea data-key="tech" placeholder="例：フォア安定"></textarea></td>
+  </tr>
+  <tr>
+    <th>フィジカル</th>
+    <td><textarea data-key="physical" placeholder="例：ラン20分"></textarea></td>
+  </tr>
+  <tr>
+    <th>戦術・メンタル</th>
+    <td><textarea data-key="mental" placeholder="例：ラリー意識"></textarea></td>
+  </tr>
+</table>
+
+<p class="hint">※ 入力すると自動で保存されます</p>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
